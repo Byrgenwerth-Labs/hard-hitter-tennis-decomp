@@ -1,6 +1,16 @@
 // rnd2.c -- the Mersenne Twister, a random number generator by Makoto Matsumoto and Takuji Nishimura
 //
 // The code follows their published C version of 1997 (mt19937int.c), so the constants have the names they have there.
+//
+// Copyright (C) 1997, 1999 Makoto Matsumoto and Takuji Nishimura.
+// This library is free software; you can redistribute it and/or modify it under the terms of the GNU Library General
+// Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option)
+// any later version.
+// This library is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+// warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Library General Public License for more
+// details (COPYING.LIB in this folder).
+//
+// Changed in 2026: this is the game's version of it, reconstructed from the game's machine code.
 
 #include "common.h"
 
